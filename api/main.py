@@ -58,6 +58,16 @@ class RecommendResponse(BaseModel):
     predicted_risk: str
     recommendations: List[RecommendationOutput]
 
+class SMEListItem(BaseModel):
+    id: str
+    name: str
+    category: str
+    region: str
+    monthly_revenue: float
+    current_funding: float
+    roi_expectation: float
+    risk_level: str
+
 # --- API ENDPOINTS ---
 
 @app.get("/")
@@ -71,6 +81,17 @@ def read_root():
 def startup_event():
     import recommendation_engine
     recommendation_engine.load_resources()
+
+@app.get("/smes", response_model=List[SMEListItem])
+def list_smes():
+    """
+    Returns the full list of SME owners from the database.
+    Useful for populating investor dashboards with real SME data.
+    """
+    import recommendation_engine
+    sme_df = recommendation_engine._smes_cleaned
+    cols = ['id', 'name', 'category', 'region', 'monthly_revenue', 'current_funding', 'roi_expectation', 'risk_level']
+    return sme_df[cols].to_dict(orient='records')
 
 @app.post("/recommend", response_model=RecommendResponse)
 def recommend(request: RecommendRequest):
