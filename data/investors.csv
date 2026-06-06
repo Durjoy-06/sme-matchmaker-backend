@@ -1,0 +1,801 @@
+id,display_name,sectors,preferred_location,min_monthly_revenue,max_monthly_revenue,ticket_size_min,ticket_size_max,risk_tolerance
+inv_1e4235,Christian Capital,"FinTech, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_c910be,Kaitlyn Capital,E-commerce,Dhaka,20000,100000,200000,1500000,Medium
+inv_cf306c,Nicole Capital,"FinTech, Healthcare",Rajshahi,20000,100000,200000,1500000,Medium
+inv_5d9910,Paul Capital,"FinTech, Healthcare",Khulna,20000,100000,200000,1500000,Medium
+inv_5379ba,Victor Capital,E-commerce,Rajshahi,50000,200000,100000,500000,Low
+inv_34b5f5,Anthony Capital,AgriTech,Dhaka,50000,200000,100000,500000,Low
+inv_36e54f,Holly Capital,"Healthcare, AgriTech",Dhaka,0,50000,50000,3000000,High
+inv_8324c4,Scott Capital,Healthcare,Sylhet,20000,100000,200000,1500000,Medium
+inv_d8b29d,Cindy Capital,"E-commerce, Healthcare",Rajshahi,0,50000,50000,3000000,High
+inv_3bc8a0,Larry Capital,"Healthcare, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_d1feb8,Andrew Capital,"AgriTech, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_7b9418,Jacqueline Capital,"FinTech, SaaS",Khulna,20000,100000,200000,1500000,Medium
+inv_cc5efb,Jason Capital,"SaaS, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_a02619,Marcus Capital,E-commerce,Chattogram,20000,100000,200000,1500000,Medium
+inv_3d810a,Penny Capital,SaaS,Dhaka,20000,100000,200000,1500000,Medium
+inv_ce1391,Paul Capital,"AgriTech, E-commerce",Dhaka,50000,200000,100000,500000,Low
+inv_2b396c,Cheryl Capital,E-commerce,Sylhet,20000,100000,200000,1500000,Medium
+inv_3e7c00,Nicole Capital,"Healthcare, AgriTech, E-commerce",Dhaka,0,50000,50000,3000000,High
+inv_ac28e4,Kristen Capital,Healthcare,Dhaka,0,50000,50000,3000000,High
+inv_24165b,Cheryl Capital,E-commerce,Dhaka,50000,200000,100000,500000,Low
+inv_7acc7e,Mike Capital,"AgriTech, E-commerce",Khulna,50000,200000,100000,500000,Low
+inv_cc0524,Katherine Capital,"SaaS, Healthcare",Rajshahi,0,50000,50000,3000000,High
+inv_fd02a4,Jessica Capital,AgriTech,Chattogram,0,50000,50000,3000000,High
+inv_0bf5fc,Courtney Capital,"E-commerce, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_cb330b,James Capital,"E-commerce, AgriTech, FinTech",Chattogram,0,50000,50000,3000000,High
+inv_6fe12f,Kiara Capital,AgriTech,Sylhet,50000,200000,100000,500000,Low
+inv_446dd8,Jennifer Capital,"FinTech, E-commerce, SaaS",Khulna,0,50000,50000,3000000,High
+inv_3c8d9d,Tonya Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_3c23e2,Sara Capital,"Healthcare, AgriTech, SaaS",Khulna,20000,100000,200000,1500000,Medium
+inv_4ae92a,Kevin Capital,"AgriTech, FinTech, E-commerce",Sylhet,20000,100000,200000,1500000,Medium
+inv_94d910,Kenneth Capital,"E-commerce, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_58692a,Eric Capital,"FinTech, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_f29434,Danielle Capital,"Healthcare, FinTech, E-commerce",Rajshahi,0,50000,50000,3000000,High
+inv_6ecea4,Matthew Capital,"AgriTech, SaaS, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_17f658,Joshua Capital,"AgriTech, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_e7c422,Randy Capital,"AgriTech, Healthcare",Dhaka,0,50000,50000,3000000,High
+inv_5aa4e0,Charles Capital,SaaS,Dhaka,50000,200000,100000,500000,Low
+inv_275e01,Molly Capital,Healthcare,Dhaka,50000,200000,100000,500000,Low
+inv_b596f4,Christopher Capital,"Healthcare, AgriTech",Sylhet,20000,100000,200000,1500000,Medium
+inv_1d3f8f,Maria Capital,FinTech,Dhaka,50000,200000,100000,500000,Low
+inv_b01b7e,Alicia Capital,"AgriTech, E-commerce, FinTech",Chattogram,0,50000,50000,3000000,High
+inv_4670ba,Mark Capital,"SaaS, E-commerce",Rajshahi,50000,200000,100000,500000,Low
+inv_f7cd4a,Brian Capital,"Healthcare, E-commerce, FinTech",Khulna,50000,200000,100000,500000,Low
+inv_017df1,Alejandra Capital,"E-commerce, SaaS",Rajshahi,0,50000,50000,3000000,High
+inv_b1a1e1,Lydia Capital,FinTech,Sylhet,20000,100000,200000,1500000,Medium
+inv_08e1c0,Rachel Capital,"Healthcare, E-commerce, SaaS",Chattogram,0,50000,50000,3000000,High
+inv_6cf174,Allen Capital,"FinTech, Healthcare, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_144ffc,Robert Capital,Healthcare,Chattogram,20000,100000,200000,1500000,Medium
+inv_de1841,Edward Capital,"SaaS, AgriTech, E-commerce",Chattogram,20000,100000,200000,1500000,Medium
+inv_18485a,Sheri Capital,FinTech,Chattogram,50000,200000,100000,500000,Low
+inv_bcd0b8,Melissa Capital,"SaaS, Healthcare",Dhaka,0,50000,50000,3000000,High
+inv_bdd68d,Erica Capital,"E-commerce, SaaS, FinTech",Khulna,0,50000,50000,3000000,High
+inv_642c21,Joseph Capital,"FinTech, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_306973,Patrick Capital,"E-commerce, FinTech",Sylhet,0,50000,50000,3000000,High
+inv_b26f83,Elizabeth Capital,"AgriTech, SaaS, E-commerce",Dhaka,50000,200000,100000,500000,Low
+inv_b27a47,William Capital,"AgriTech, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_967130,Nicole Capital,"SaaS, Healthcare, E-commerce",Sylhet,20000,100000,200000,1500000,Medium
+inv_db1c47,Ashley Capital,"E-commerce, Healthcare, FinTech",Rajshahi,50000,200000,100000,500000,Low
+inv_a49bf5,Donna Capital,"FinTech, AgriTech, E-commerce",Khulna,20000,100000,200000,1500000,Medium
+inv_596fda,Sean Capital,"Healthcare, E-commerce",Chattogram,20000,100000,200000,1500000,Medium
+inv_a0931a,Jeffrey Capital,Healthcare,Sylhet,20000,100000,200000,1500000,Medium
+inv_4918c2,Samantha Capital,AgriTech,Dhaka,0,50000,50000,3000000,High
+inv_e9665d,Paul Capital,"SaaS, AgriTech, FinTech",Dhaka,0,50000,50000,3000000,High
+inv_7a1de5,William Capital,"SaaS, AgriTech",Khulna,0,50000,50000,3000000,High
+inv_fabc77,Tyler Capital,SaaS,Sylhet,0,50000,50000,3000000,High
+inv_0b3499,Zachary Capital,AgriTech,Khulna,20000,100000,200000,1500000,Medium
+inv_4b7904,Roger Capital,SaaS,Dhaka,50000,200000,100000,500000,Low
+inv_eaf1f3,Adam Capital,"E-commerce, FinTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_b2cfab,Chad Capital,"SaaS, Healthcare",Sylhet,20000,100000,200000,1500000,Medium
+inv_a20ec4,Michael Capital,"FinTech, AgriTech, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_68ca3a,Christina Capital,AgriTech,Chattogram,50000,200000,100000,500000,Low
+inv_836fc4,Angela Capital,"SaaS, AgriTech",Dhaka,0,50000,50000,3000000,High
+inv_0979df,Jennifer Capital,Healthcare,Dhaka,50000,200000,100000,500000,Low
+inv_7bd084,Kimberly Capital,"E-commerce, Healthcare, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_da05ad,Laura Capital,"FinTech, AgriTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_7e549c,Ebony Capital,SaaS,Dhaka,0,50000,50000,3000000,High
+inv_aeee6b,Tara Capital,AgriTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_e4b351,Shawn Capital,"E-commerce, SaaS, FinTech",Rajshahi,0,50000,50000,3000000,High
+inv_54d10d,Robert Capital,"FinTech, Healthcare",Rajshahi,20000,100000,200000,1500000,Medium
+inv_baa96e,Sarah Capital,"AgriTech, E-commerce, Healthcare",Sylhet,20000,100000,200000,1500000,Medium
+inv_1385fa,Ruth Capital,E-commerce,Dhaka,20000,100000,200000,1500000,Medium
+inv_76837f,Kendra Capital,E-commerce,Rajshahi,0,50000,50000,3000000,High
+inv_82f101,Heather Capital,"Healthcare, E-commerce",Chattogram,50000,200000,100000,500000,Low
+inv_6bd6f0,Christopher Capital,"Healthcare, E-commerce",Rajshahi,0,50000,50000,3000000,High
+inv_ec04a4,Thomas Capital,"Healthcare, FinTech, AgriTech",Rajshahi,50000,200000,100000,500000,Low
+inv_8b963c,Alexander Capital,SaaS,Chattogram,50000,200000,100000,500000,Low
+inv_cadb04,Tracey Capital,"Healthcare, SaaS, FinTech",Sylhet,20000,100000,200000,1500000,Medium
+inv_c15b97,Gloria Capital,AgriTech,Sylhet,0,50000,50000,3000000,High
+inv_88f830,Jessica Capital,"SaaS, Healthcare",Rajshahi,50000,200000,100000,500000,Low
+inv_cb53e4,Erik Capital,"FinTech, SaaS, AgriTech",Dhaka,0,50000,50000,3000000,High
+inv_9c00c4,Tamara Capital,"AgriTech, FinTech, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_42d639,Kyle Capital,"E-commerce, FinTech, Healthcare",Dhaka,0,50000,50000,3000000,High
+inv_e8aba8,James Capital,"AgriTech, E-commerce",Dhaka,50000,200000,100000,500000,Low
+inv_598307,Frederick Capital,SaaS,Rajshahi,20000,100000,200000,1500000,Medium
+inv_ffc3a9,Robert Capital,"SaaS, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_159169,Erica Capital,"FinTech, AgriTech",Sylhet,20000,100000,200000,1500000,Medium
+inv_dfbf71,Joe Capital,"SaaS, Healthcare, AgriTech",Dhaka,0,50000,50000,3000000,High
+inv_51c475,Laura Capital,"AgriTech, FinTech, E-commerce",Chattogram,20000,100000,200000,1500000,Medium
+inv_719bd1,Paul Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_e580da,Kathryn Capital,FinTech,Rajshahi,50000,200000,100000,500000,Low
+inv_2e624b,Mario Capital,SaaS,Rajshahi,50000,200000,100000,500000,Low
+inv_69612f,William Capital,"Healthcare, AgriTech",Sylhet,20000,100000,200000,1500000,Medium
+inv_c04e3b,Ashley Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_025899,William Capital,FinTech,Chattogram,20000,100000,200000,1500000,Medium
+inv_1a64d2,Amber Capital,"FinTech, E-commerce",Chattogram,50000,200000,100000,500000,Low
+inv_cf7efd,Norman Capital,Healthcare,Khulna,50000,200000,100000,500000,Low
+inv_4b2ee8,Sabrina Capital,"AgriTech, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_e96408,Amy Capital,"AgriTech, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_88d52d,Alexander Capital,"SaaS, Healthcare",Chattogram,0,50000,50000,3000000,High
+inv_d39a64,Sheena Capital,"FinTech, SaaS, Healthcare",Dhaka,0,50000,50000,3000000,High
+inv_2432ed,Jennifer Capital,"E-commerce, Healthcare, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_b1ca3d,Dominic Capital,"SaaS, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_6dba48,Carrie Capital,"Healthcare, FinTech, SaaS",Chattogram,20000,100000,200000,1500000,Medium
+inv_518b5b,Robin Capital,"SaaS, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_131604,Eric Capital,"SaaS, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_d5a6d2,Vickie Capital,"FinTech, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_a98cef,Debra Capital,"FinTech, E-commerce, AgriTech",Sylhet,20000,100000,200000,1500000,Medium
+inv_b5ba96,Gabriel Capital,E-commerce,Dhaka,20000,100000,200000,1500000,Medium
+inv_d8c937,Joshua Capital,SaaS,Chattogram,50000,200000,100000,500000,Low
+inv_bb4eec,Barbara Capital,E-commerce,Dhaka,0,50000,50000,3000000,High
+inv_5f6d19,Julia Capital,"FinTech, AgriTech",Chattogram,0,50000,50000,3000000,High
+inv_33fdd1,Cole Capital,"Healthcare, AgriTech",Khulna,0,50000,50000,3000000,High
+inv_534608,Jennifer Capital,"SaaS, FinTech, E-commerce",Rajshahi,0,50000,50000,3000000,High
+inv_6d36bd,Todd Capital,"E-commerce, SaaS",Khulna,20000,100000,200000,1500000,Medium
+inv_dd85db,Karina Capital,Healthcare,Chattogram,0,50000,50000,3000000,High
+inv_aab9c9,Christopher Capital,"E-commerce, Healthcare, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_b30064,Sierra Capital,SaaS,Dhaka,20000,100000,200000,1500000,Medium
+inv_88f793,Laura Capital,E-commerce,Chattogram,0,50000,50000,3000000,High
+inv_e04a42,Jason Capital,AgriTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_c4f077,Stacey Capital,"FinTech, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_93cfb7,Sandra Capital,"SaaS, AgriTech",Khulna,50000,200000,100000,500000,Low
+inv_5f8c74,Eileen Capital,Healthcare,Dhaka,20000,100000,200000,1500000,Medium
+inv_cb52f9,Mary Capital,FinTech,Dhaka,50000,200000,100000,500000,Low
+inv_157537,Kathleen Capital,"FinTech, AgriTech, Healthcare",Sylhet,50000,200000,100000,500000,Low
+inv_dec817,Jennifer Capital,AgriTech,Dhaka,0,50000,50000,3000000,High
+inv_bf449c,Victoria Capital,"SaaS, E-commerce",Chattogram,0,50000,50000,3000000,High
+inv_b9bbd9,Meghan Capital,"SaaS, E-commerce",Dhaka,0,50000,50000,3000000,High
+inv_afe379,Janet Capital,"Healthcare, FinTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_fec2bb,Courtney Capital,"Healthcare, FinTech",Sylhet,20000,100000,200000,1500000,Medium
+inv_e24d05,Chris Capital,SaaS,Dhaka,0,50000,50000,3000000,High
+inv_9c99e9,Jessica Capital,"AgriTech, SaaS",Sylhet,0,50000,50000,3000000,High
+inv_d12845,Annette Capital,SaaS,Chattogram,20000,100000,200000,1500000,Medium
+inv_1d7e45,Whitney Capital,"FinTech, AgriTech, E-commerce",Dhaka,50000,200000,100000,500000,Low
+inv_cc52b2,Travis Capital,SaaS,Dhaka,20000,100000,200000,1500000,Medium
+inv_e42f54,Brittany Capital,"Healthcare, E-commerce, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_7888e0,David Capital,E-commerce,Chattogram,0,50000,50000,3000000,High
+inv_7fb07a,Diana Capital,"SaaS, AgriTech",Khulna,20000,100000,200000,1500000,Medium
+inv_1330e5,William Capital,"AgriTech, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_6b47a6,Brooke Capital,"E-commerce, AgriTech, SaaS",Sylhet,20000,100000,200000,1500000,Medium
+inv_a7ed50,Vincent Capital,Healthcare,Dhaka,50000,200000,100000,500000,Low
+inv_89a173,Rachael Capital,"FinTech, AgriTech, SaaS",Sylhet,0,50000,50000,3000000,High
+inv_931563,Samantha Capital,"AgriTech, FinTech, E-commerce",Dhaka,50000,200000,100000,500000,Low
+inv_d24f9f,Kevin Capital,"AgriTech, Healthcare, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_e9d7af,Henry Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_4308cb,Nancy Capital,"SaaS, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_ec4c05,Amber Capital,FinTech,Chattogram,20000,100000,200000,1500000,Medium
+inv_e9bf50,Karen Capital,"E-commerce, Healthcare",Sylhet,20000,100000,200000,1500000,Medium
+inv_1b290a,Matthew Capital,"SaaS, AgriTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_9413fc,Heather Capital,"FinTech, Healthcare, AgriTech",Dhaka,50000,200000,100000,500000,Low
+inv_433da4,Karen Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_65f4f5,Justin Capital,"SaaS, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_3595bf,Timothy Capital,"AgriTech, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_77bcfc,Dylan Capital,"Healthcare, SaaS",Rajshahi,20000,100000,200000,1500000,Medium
+inv_b7acf7,Denise Capital,"SaaS, Healthcare",Chattogram,20000,100000,200000,1500000,Medium
+inv_1b4007,Rhonda Capital,"AgriTech, E-commerce, FinTech",Sylhet,20000,100000,200000,1500000,Medium
+inv_c05209,Anthony Capital,E-commerce,Khulna,20000,100000,200000,1500000,Medium
+inv_7c97a8,Megan Capital,"SaaS, AgriTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_1233ec,Raymond Capital,"AgriTech, FinTech, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_11b57f,Hunter Capital,SaaS,Khulna,0,50000,50000,3000000,High
+inv_5a197f,Adriana Capital,Healthcare,Chattogram,20000,100000,200000,1500000,Medium
+inv_056aad,Laurie Capital,"AgriTech, E-commerce, Healthcare",Dhaka,0,50000,50000,3000000,High
+inv_931aa6,Joe Capital,"SaaS, E-commerce, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_a860ec,Manuel Capital,"SaaS, AgriTech, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_1b1dd1,Tamara Capital,"Healthcare, SaaS, E-commerce",Khulna,50000,200000,100000,500000,Low
+inv_7a223f,Joseph Capital,AgriTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_f7e141,Jason Capital,"SaaS, FinTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_cb72d1,Olivia Capital,E-commerce,Dhaka,20000,100000,200000,1500000,Medium
+inv_3837f0,Susan Capital,AgriTech,Khulna,20000,100000,200000,1500000,Medium
+inv_609eda,Amy Capital,E-commerce,Rajshahi,50000,200000,100000,500000,Low
+inv_ba6bf7,Donna Capital,"AgriTech, Healthcare, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_8561c0,Jennifer Capital,"AgriTech, FinTech, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_22cb99,Joshua Capital,"SaaS, E-commerce",Chattogram,0,50000,50000,3000000,High
+inv_b612c7,Christopher Capital,"AgriTech, SaaS, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_67c73a,Brittany Capital,"FinTech, E-commerce",Chattogram,50000,200000,100000,500000,Low
+inv_3d786b,Janet Capital,SaaS,Chattogram,20000,100000,200000,1500000,Medium
+inv_119561,Brian Capital,"Healthcare, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_00f500,William Capital,AgriTech,Khulna,0,50000,50000,3000000,High
+inv_cf8c08,Kristen Capital,"E-commerce, SaaS",Chattogram,0,50000,50000,3000000,High
+inv_5fb2ef,Amanda Capital,"FinTech, SaaS, E-commerce",Chattogram,20000,100000,200000,1500000,Medium
+inv_252903,Stephen Capital,"E-commerce, Healthcare",Chattogram,0,50000,50000,3000000,High
+inv_6c087e,Deanna Capital,"Healthcare, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_f1a8fc,Louis Capital,"FinTech, AgriTech, SaaS",Dhaka,0,50000,50000,3000000,High
+inv_4c1600,Tammy Capital,FinTech,Khulna,20000,100000,200000,1500000,Medium
+inv_359592,Benjamin Capital,"SaaS, AgriTech, E-commerce",Sylhet,50000,200000,100000,500000,Low
+inv_397a33,Kenneth Capital,"SaaS, AgriTech",Rajshahi,50000,200000,100000,500000,Low
+inv_8ec21e,Joan Capital,"Healthcare, FinTech, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_e3cac0,Brittany Capital,"Healthcare, E-commerce, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_b4bcc9,John Capital,FinTech,Sylhet,0,50000,50000,3000000,High
+inv_aeb2ed,Andrea Capital,AgriTech,Dhaka,50000,200000,100000,500000,Low
+inv_de4431,Brenda Capital,"AgriTech, Healthcare",Dhaka,0,50000,50000,3000000,High
+inv_69eedb,Courtney Capital,"AgriTech, SaaS, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_40268d,Nancy Capital,"Healthcare, SaaS, AgriTech",Khulna,20000,100000,200000,1500000,Medium
+inv_5d509f,Sarah Capital,"E-commerce, Healthcare, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_887036,Gary Capital,"SaaS, AgriTech",Rajshahi,50000,200000,100000,500000,Low
+inv_439405,Amber Capital,Healthcare,Chattogram,20000,100000,200000,1500000,Medium
+inv_d24d29,Penny Capital,"Healthcare, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_acd2be,Melissa Capital,"SaaS, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_c02e79,Heather Capital,AgriTech,Khulna,0,50000,50000,3000000,High
+inv_d15185,Garrett Capital,"Healthcare, E-commerce",Rajshahi,20000,100000,200000,1500000,Medium
+inv_88e0de,Larry Capital,"AgriTech, E-commerce, FinTech",Chattogram,50000,200000,100000,500000,Low
+inv_f0fa14,Stephanie Capital,"SaaS, FinTech",Dhaka,0,50000,50000,3000000,High
+inv_f3eb59,Kelly Capital,FinTech,Chattogram,20000,100000,200000,1500000,Medium
+inv_d30d59,Angelica Capital,"AgriTech, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_bcf375,David Capital,"AgriTech, Healthcare, E-commerce",Rajshahi,20000,100000,200000,1500000,Medium
+inv_53f8e0,Cory Capital,"E-commerce, SaaS, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_cef841,Chris Capital,"E-commerce, Healthcare",Chattogram,50000,200000,100000,500000,Low
+inv_45b752,Matthew Capital,"FinTech, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_460d6b,Pamela Capital,"AgriTech, FinTech",Rajshahi,0,50000,50000,3000000,High
+inv_215e52,Michael Capital,"Healthcare, E-commerce",Khulna,20000,100000,200000,1500000,Medium
+inv_806c91,Richard Capital,"SaaS, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_a31406,Leon Capital,SaaS,Dhaka,50000,200000,100000,500000,Low
+inv_5af1df,Katherine Capital,E-commerce,Dhaka,0,50000,50000,3000000,High
+inv_f2c44d,Joshua Capital,"SaaS, AgriTech",Sylhet,0,50000,50000,3000000,High
+inv_48067f,Teresa Capital,"FinTech, AgriTech, E-commerce",Khulna,0,50000,50000,3000000,High
+inv_baf47d,Elizabeth Capital,AgriTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_56d558,Mark Capital,"E-commerce, FinTech",Khulna,50000,200000,100000,500000,Low
+inv_0f0279,Craig Capital,"AgriTech, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_c7fed4,Shawn Capital,E-commerce,Dhaka,20000,100000,200000,1500000,Medium
+inv_c6c856,Angela Capital,E-commerce,Dhaka,20000,100000,200000,1500000,Medium
+inv_47188e,Joseph Capital,"AgriTech, SaaS, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_44b268,Andrew Capital,AgriTech,Dhaka,50000,200000,100000,500000,Low
+inv_2492bf,Tracey Capital,Healthcare,Rajshahi,0,50000,50000,3000000,High
+inv_aad9c7,Patricia Capital,Healthcare,Dhaka,20000,100000,200000,1500000,Medium
+inv_d29b78,Joshua Capital,E-commerce,Dhaka,50000,200000,100000,500000,Low
+inv_07597d,Julie Capital,"E-commerce, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_bd3052,Raven Capital,"AgriTech, Healthcare",Chattogram,50000,200000,100000,500000,Low
+inv_0cb007,Jacob Capital,"E-commerce, FinTech",Chattogram,50000,200000,100000,500000,Low
+inv_18d00b,Daniel Capital,"E-commerce, SaaS, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_afe0df,Kevin Capital,AgriTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_4d684f,Karen Capital,E-commerce,Sylhet,20000,100000,200000,1500000,Medium
+inv_085e6a,Mary Capital,"FinTech, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_622e7e,Bruce Capital,AgriTech,Rajshahi,50000,200000,100000,500000,Low
+inv_0d3112,Steven Capital,"E-commerce, Healthcare",Sylhet,20000,100000,200000,1500000,Medium
+inv_c04cc8,Daniel Capital,"Healthcare, E-commerce, AgriTech",Chattogram,50000,200000,100000,500000,Low
+inv_c8db42,Matthew Capital,"SaaS, Healthcare, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_c87206,Brenda Capital,"Healthcare, FinTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_d1ff6f,Monique Capital,AgriTech,Khulna,20000,100000,200000,1500000,Medium
+inv_2708f6,Rita Capital,"AgriTech, FinTech",Khulna,20000,100000,200000,1500000,Medium
+inv_1a7af2,Jonathan Capital,FinTech,Rajshahi,20000,100000,200000,1500000,Medium
+inv_a217fb,Laura Capital,E-commerce,Chattogram,0,50000,50000,3000000,High
+inv_a092e0,Cathy Capital,"AgriTech, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_417d2f,Patricia Capital,"Healthcare, FinTech, SaaS",Rajshahi,50000,200000,100000,500000,Low
+inv_895f47,David Capital,AgriTech,Chattogram,50000,200000,100000,500000,Low
+inv_522f5b,Christopher Capital,"SaaS, FinTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_443457,Samantha Capital,"Healthcare, FinTech, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_c51c0b,James Capital,"AgriTech, SaaS, E-commerce",Dhaka,0,50000,50000,3000000,High
+inv_366aa0,Justin Capital,AgriTech,Rajshahi,50000,200000,100000,500000,Low
+inv_33dfe7,Emily Capital,AgriTech,Chattogram,20000,100000,200000,1500000,Medium
+inv_133e36,Catherine Capital,"AgriTech, E-commerce",Dhaka,0,50000,50000,3000000,High
+inv_815900,Denise Capital,"Healthcare, E-commerce, AgriTech",Sylhet,20000,100000,200000,1500000,Medium
+inv_d7acd9,Kathryn Capital,"SaaS, AgriTech, FinTech",Sylhet,0,50000,50000,3000000,High
+inv_17f114,Kathleen Capital,"AgriTech, SaaS, Healthcare",Sylhet,0,50000,50000,3000000,High
+inv_7ad03d,Patricia Capital,"FinTech, SaaS, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_a4e772,Jill Capital,"FinTech, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_cb72b4,Jorge Capital,"FinTech, SaaS, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_3d9c59,Scott Capital,SaaS,Rajshahi,20000,100000,200000,1500000,Medium
+inv_ac1126,Alison Capital,E-commerce,Khulna,20000,100000,200000,1500000,Medium
+inv_56c948,Amanda Capital,"E-commerce, AgriTech, FinTech",Chattogram,50000,200000,100000,500000,Low
+inv_01a45d,Jenna Capital,"Healthcare, FinTech",Khulna,20000,100000,200000,1500000,Medium
+inv_ae5da8,Luis Capital,SaaS,Dhaka,50000,200000,100000,500000,Low
+inv_5e0990,Cindy Capital,"SaaS, AgriTech",Dhaka,50000,200000,100000,500000,Low
+inv_0cd3a6,Melissa Capital,"AgriTech, SaaS",Sylhet,20000,100000,200000,1500000,Medium
+inv_420978,Luis Capital,"E-commerce, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_bb5cb1,Heather Capital,AgriTech,Rajshahi,20000,100000,200000,1500000,Medium
+inv_0aff07,Matthew Capital,Healthcare,Dhaka,50000,200000,100000,500000,Low
+inv_acd70f,Cory Capital,"FinTech, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_2535d9,Steven Capital,"AgriTech, E-commerce, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_17abee,John Capital,Healthcare,Dhaka,50000,200000,100000,500000,Low
+inv_fbe69f,Andrew Capital,"SaaS, AgriTech, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_2121bb,Thomas Capital,"AgriTech, E-commerce, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_39d9b0,Robin Capital,"FinTech, AgriTech, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_4980fa,David Capital,"AgriTech, E-commerce",Sylhet,20000,100000,200000,1500000,Medium
+inv_897f5a,Colleen Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_8e54b1,Kristen Capital,"AgriTech, FinTech, Healthcare",Sylhet,20000,100000,200000,1500000,Medium
+inv_fa7340,Diana Capital,Healthcare,Dhaka,50000,200000,100000,500000,Low
+inv_d0418f,Carrie Capital,FinTech,Chattogram,50000,200000,100000,500000,Low
+inv_d9b332,Greg Capital,SaaS,Dhaka,20000,100000,200000,1500000,Medium
+inv_6d27ff,William Capital,E-commerce,Khulna,20000,100000,200000,1500000,Medium
+inv_79bef1,Vernon Capital,Healthcare,Dhaka,20000,100000,200000,1500000,Medium
+inv_1d2fe1,Ryan Capital,"SaaS, Healthcare, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_d16213,Tim Capital,"E-commerce, Healthcare, FinTech",Dhaka,0,50000,50000,3000000,High
+inv_9e5a98,Ryan Capital,"Healthcare, SaaS, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_e4f5d8,Renee Capital,"AgriTech, SaaS",Chattogram,50000,200000,100000,500000,Low
+inv_633b85,Michael Capital,FinTech,Chattogram,20000,100000,200000,1500000,Medium
+inv_53b18d,Brandon Capital,"E-commerce, FinTech",Chattogram,50000,200000,100000,500000,Low
+inv_b22fdd,Edward Capital,E-commerce,Dhaka,20000,100000,200000,1500000,Medium
+inv_15b48e,Jon Capital,"FinTech, AgriTech, Healthcare",Sylhet,20000,100000,200000,1500000,Medium
+inv_d04f46,Brittney Capital,FinTech,Sylhet,20000,100000,200000,1500000,Medium
+inv_822da7,Kimberly Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_c7c413,Vincent Capital,SaaS,Dhaka,20000,100000,200000,1500000,Medium
+inv_43d24c,Jennifer Capital,"SaaS, AgriTech, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_e26789,Robert Capital,"AgriTech, FinTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_b3662b,Todd Capital,E-commerce,Sylhet,20000,100000,200000,1500000,Medium
+inv_8e7be7,Joseph Capital,"E-commerce, FinTech",Chattogram,50000,200000,100000,500000,Low
+inv_1c263e,Lisa Capital,"FinTech, AgriTech, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_2bbfe3,Rachael Capital,SaaS,Dhaka,50000,200000,100000,500000,Low
+inv_5415c7,Holly Capital,AgriTech,Khulna,0,50000,50000,3000000,High
+inv_aed039,Patricia Capital,FinTech,Chattogram,50000,200000,100000,500000,Low
+inv_6e541e,Suzanne Capital,FinTech,Khulna,50000,200000,100000,500000,Low
+inv_43ea61,Catherine Capital,E-commerce,Rajshahi,50000,200000,100000,500000,Low
+inv_a2224a,Michael Capital,"Healthcare, SaaS",Chattogram,50000,200000,100000,500000,Low
+inv_d2e53f,Lisa Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_296c63,Joseph Capital,E-commerce,Khulna,20000,100000,200000,1500000,Medium
+inv_916c25,John Capital,"E-commerce, Healthcare",Dhaka,0,50000,50000,3000000,High
+inv_d8ae20,Edward Capital,"AgriTech, Healthcare, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_c25b19,Calvin Capital,"SaaS, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_6751b1,Sheila Capital,"AgriTech, SaaS",Chattogram,20000,100000,200000,1500000,Medium
+inv_d12e08,Anthony Capital,"Healthcare, AgriTech, FinTech",Chattogram,50000,200000,100000,500000,Low
+inv_0e9dca,Robin Capital,"SaaS, E-commerce",Dhaka,50000,200000,100000,500000,Low
+inv_c48bfb,Kyle Capital,"AgriTech, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_75d088,Crystal Capital,"SaaS, E-commerce, FinTech",Dhaka,0,50000,50000,3000000,High
+inv_d4591a,Troy Capital,"Healthcare, AgriTech",Rajshahi,50000,200000,100000,500000,Low
+inv_38fbb9,Brian Capital,"E-commerce, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_1eb518,William Capital,"AgriTech, E-commerce",Khulna,20000,100000,200000,1500000,Medium
+inv_6cfdf8,Garrett Capital,"SaaS, E-commerce, AgriTech",Khulna,20000,100000,200000,1500000,Medium
+inv_7def1f,Andrew Capital,"FinTech, AgriTech, E-commerce",Dhaka,0,50000,50000,3000000,High
+inv_8b2c6e,Charles Capital,"E-commerce, AgriTech, FinTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_89a8e6,Taylor Capital,Healthcare,Dhaka,20000,100000,200000,1500000,Medium
+inv_caf2d7,Lynn Capital,"AgriTech, SaaS, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_45940e,Michael Capital,"AgriTech, Healthcare",Sylhet,0,50000,50000,3000000,High
+inv_253ce1,Christopher Capital,"E-commerce, Healthcare",Khulna,50000,200000,100000,500000,Low
+inv_6154e5,Joshua Capital,AgriTech,Khulna,0,50000,50000,3000000,High
+inv_d2714f,Barbara Capital,E-commerce,Chattogram,0,50000,50000,3000000,High
+inv_a5e09b,Michael Capital,FinTech,Chattogram,0,50000,50000,3000000,High
+inv_148db4,Michael Capital,"FinTech, SaaS, Healthcare",Dhaka,0,50000,50000,3000000,High
+inv_a14941,Kevin Capital,"Healthcare, SaaS",Rajshahi,20000,100000,200000,1500000,Medium
+inv_41441f,Deanna Capital,"AgriTech, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_1ee1ab,Renee Capital,"E-commerce, Healthcare, AgriTech",Dhaka,50000,200000,100000,500000,Low
+inv_73656e,Austin Capital,"AgriTech, FinTech, Healthcare",Sylhet,20000,100000,200000,1500000,Medium
+inv_353cbd,Charles Capital,"SaaS, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_4ba4c1,Zachary Capital,"SaaS, AgriTech, FinTech",Khulna,0,50000,50000,3000000,High
+inv_c4ff6b,Andrew Capital,"SaaS, AgriTech, Healthcare",Dhaka,0,50000,50000,3000000,High
+inv_0242ce,Robert Capital,"FinTech, AgriTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_b11d3a,Olivia Capital,"E-commerce, Healthcare, SaaS",Khulna,20000,100000,200000,1500000,Medium
+inv_38ba5b,Ricky Capital,"SaaS, Healthcare, E-commerce",Sylhet,50000,200000,100000,500000,Low
+inv_54a8b1,Emily Capital,"Healthcare, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_9ad99b,James Capital,Healthcare,Dhaka,20000,100000,200000,1500000,Medium
+inv_47b8b2,Tara Capital,SaaS,Dhaka,20000,100000,200000,1500000,Medium
+inv_0a31ec,Bradley Capital,"SaaS, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_218f91,Morgan Capital,"FinTech, Healthcare",Chattogram,20000,100000,200000,1500000,Medium
+inv_cf9964,Sara Capital,"SaaS, Healthcare, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_e2f9e6,Joshua Capital,"E-commerce, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_a92cb0,Shannon Capital,FinTech,Rajshahi,20000,100000,200000,1500000,Medium
+inv_d9dd2f,Susan Capital,"E-commerce, SaaS, AgriTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_61b630,Sarah Capital,Healthcare,Khulna,0,50000,50000,3000000,High
+inv_09a1d4,Allison Capital,"E-commerce, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_609353,Gary Capital,"Healthcare, FinTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_259ec3,Meagan Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_9a670a,Michelle Capital,E-commerce,Dhaka,0,50000,50000,3000000,High
+inv_f18296,Erin Capital,"SaaS, E-commerce, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_450140,Angela Capital,"AgriTech, SaaS, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_ba1f14,David Capital,"SaaS, Healthcare",Chattogram,20000,100000,200000,1500000,Medium
+inv_e5cdba,Anthony Capital,SaaS,Rajshahi,50000,200000,100000,500000,Low
+inv_d5e912,William Capital,FinTech,Rajshahi,0,50000,50000,3000000,High
+inv_d8d29d,Destiny Capital,"E-commerce, Healthcare, FinTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_dff4c5,Jesse Capital,"Healthcare, FinTech, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_eace63,Benjamin Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_43071c,Jennifer Capital,FinTech,Chattogram,20000,100000,200000,1500000,Medium
+inv_340548,Linda Capital,"AgriTech, FinTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_94f3d8,Kimberly Capital,"AgriTech, E-commerce, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_06d022,James Capital,FinTech,Sylhet,20000,100000,200000,1500000,Medium
+inv_8344a7,Denise Capital,"E-commerce, AgriTech, Healthcare",Chattogram,20000,100000,200000,1500000,Medium
+inv_b5e966,Dawn Capital,"Healthcare, SaaS, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_f6a76d,Linda Capital,"E-commerce, FinTech",Khulna,20000,100000,200000,1500000,Medium
+inv_56f0af,Ronald Capital,"E-commerce, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_fd5b1e,Nicholas Capital,"FinTech, Healthcare, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_baf4c9,Renee Capital,"AgriTech, FinTech",Dhaka,0,50000,50000,3000000,High
+inv_43d34b,Henry Capital,FinTech,Dhaka,0,50000,50000,3000000,High
+inv_4a003f,Sara Capital,"AgriTech, Healthcare, E-commerce",Dhaka,50000,200000,100000,500000,Low
+inv_58ee57,Stacy Capital,"SaaS, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_0f7370,Richard Capital,"Healthcare, E-commerce",Dhaka,0,50000,50000,3000000,High
+inv_5c33a6,Jessica Capital,"FinTech, E-commerce, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_ed47a8,Kimberly Capital,"SaaS, Healthcare, AgriTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_5118c1,John Capital,FinTech,Sylhet,50000,200000,100000,500000,Low
+inv_f2d60e,Sara Capital,SaaS,Sylhet,20000,100000,200000,1500000,Medium
+inv_a48380,Michael Capital,"Healthcare, FinTech, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_6e2dac,Angela Capital,"FinTech, E-commerce, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_02fe0b,Jose Capital,"E-commerce, SaaS, FinTech",Dhaka,0,50000,50000,3000000,High
+inv_949606,Deanna Capital,"E-commerce, FinTech, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_a50aa6,Carol Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_1b73fc,Edward Capital,E-commerce,Dhaka,50000,200000,100000,500000,Low
+inv_4655d4,Timothy Capital,"AgriTech, SaaS, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_441796,Kara Capital,"AgriTech, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_6c741e,Kristi Capital,"AgriTech, FinTech",Sylhet,50000,200000,100000,500000,Low
+inv_344db0,Lynn Capital,Healthcare,Sylhet,20000,100000,200000,1500000,Medium
+inv_d30755,Sean Capital,E-commerce,Dhaka,20000,100000,200000,1500000,Medium
+inv_7a5c34,Victoria Capital,Healthcare,Dhaka,50000,200000,100000,500000,Low
+inv_e0f211,Erin Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_127e08,Alyssa Capital,"SaaS, Healthcare",Chattogram,20000,100000,200000,1500000,Medium
+inv_3c8387,Tabitha Capital,"Healthcare, E-commerce",Dhaka,0,50000,50000,3000000,High
+inv_bda669,Shawn Capital,"FinTech, SaaS",Sylhet,50000,200000,100000,500000,Low
+inv_49cfe9,Alison Capital,"SaaS, E-commerce, FinTech",Khulna,0,50000,50000,3000000,High
+inv_e3b673,Courtney Capital,"E-commerce, AgriTech, FinTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_efec19,Robert Capital,AgriTech,Dhaka,0,50000,50000,3000000,High
+inv_dd258d,David Capital,SaaS,Chattogram,0,50000,50000,3000000,High
+inv_1de9da,Amy Capital,"Healthcare, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_b46c79,Tyler Capital,"AgriTech, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_8bdac2,Jon Capital,"SaaS, AgriTech, FinTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_b8c536,Marcus Capital,"SaaS, FinTech, AgriTech",Khulna,20000,100000,200000,1500000,Medium
+inv_fda3d6,Leslie Capital,"Healthcare, FinTech, E-commerce",Khulna,20000,100000,200000,1500000,Medium
+inv_df2d98,James Capital,"SaaS, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_d6f7cf,Charles Capital,"E-commerce, Healthcare, FinTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_3abe35,Matthew Capital,"Healthcare, FinTech, AgriTech",Chattogram,50000,200000,100000,500000,Low
+inv_c22f33,Calvin Capital,"SaaS, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_321ed5,Kristen Capital,AgriTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_39e504,Daniel Capital,"E-commerce, AgriTech",Khulna,0,50000,50000,3000000,High
+inv_edf1ff,Jason Capital,AgriTech,Sylhet,20000,100000,200000,1500000,Medium
+inv_33647f,Donald Capital,"FinTech, SaaS",Chattogram,20000,100000,200000,1500000,Medium
+inv_f2959e,Theresa Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_6a3db6,Pamela Capital,"Healthcare, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_a4ffa8,Adam Capital,"AgriTech, FinTech, E-commerce",Chattogram,20000,100000,200000,1500000,Medium
+inv_a4cde1,Andrew Capital,"SaaS, FinTech, E-commerce",Chattogram,0,50000,50000,3000000,High
+inv_f23e8b,Danielle Capital,"Healthcare, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_55a7a8,Kimberly Capital,"Healthcare, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_6e87d8,Brenda Capital,"E-commerce, Healthcare, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_65d6c8,Regina Capital,"SaaS, FinTech",Sylhet,50000,200000,100000,500000,Low
+inv_0f985b,Jon Capital,E-commerce,Sylhet,20000,100000,200000,1500000,Medium
+inv_cc65e3,Daniel Capital,"Healthcare, SaaS, E-commerce",Dhaka,0,50000,50000,3000000,High
+inv_0b4331,Robert Capital,E-commerce,Dhaka,20000,100000,200000,1500000,Medium
+inv_4c927f,William Capital,E-commerce,Dhaka,20000,100000,200000,1500000,Medium
+inv_5a39f7,Sheena Capital,"E-commerce, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_120ff5,Mark Capital,"AgriTech, E-commerce",Sylhet,50000,200000,100000,500000,Low
+inv_0e7ffe,Nicole Capital,E-commerce,Chattogram,50000,200000,100000,500000,Low
+inv_b5a4df,Shaun Capital,FinTech,Sylhet,20000,100000,200000,1500000,Medium
+inv_c3092c,Christy Capital,SaaS,Dhaka,0,50000,50000,3000000,High
+inv_da9726,David Capital,"AgriTech, E-commerce, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_093dca,Melanie Capital,"SaaS, E-commerce, AgriTech",Sylhet,20000,100000,200000,1500000,Medium
+inv_40db66,Michael Capital,"FinTech, AgriTech, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_e42b98,Jason Capital,"FinTech, AgriTech",Sylhet,50000,200000,100000,500000,Low
+inv_0d47a9,Kent Capital,"SaaS, E-commerce, FinTech",Khulna,20000,100000,200000,1500000,Medium
+inv_fc689f,Cody Capital,FinTech,Rajshahi,50000,200000,100000,500000,Low
+inv_e06b5a,Susan Capital,FinTech,Dhaka,0,50000,50000,3000000,High
+inv_f66805,Joseph Capital,"AgriTech, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_264236,Emily Capital,"AgriTech, SaaS",Chattogram,50000,200000,100000,500000,Low
+inv_592264,Michael Capital,E-commerce,Rajshahi,20000,100000,200000,1500000,Medium
+inv_1d54ef,Christopher Capital,"SaaS, FinTech, E-commerce",Dhaka,50000,200000,100000,500000,Low
+inv_4e6b24,Philip Capital,"SaaS, FinTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_f568e8,Matthew Capital,"E-commerce, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_1f72cb,Kevin Capital,SaaS,Dhaka,0,50000,50000,3000000,High
+inv_d04933,Joshua Capital,"E-commerce, SaaS, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_165da2,Heather Capital,E-commerce,Khulna,20000,100000,200000,1500000,Medium
+inv_55517a,Kimberly Capital,AgriTech,Rajshahi,20000,100000,200000,1500000,Medium
+inv_ed27d5,Jennifer Capital,"FinTech, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_22d459,Cassandra Capital,AgriTech,Chattogram,50000,200000,100000,500000,Low
+inv_79be58,Lisa Capital,"AgriTech, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_68f313,Nathan Capital,SaaS,Chattogram,20000,100000,200000,1500000,Medium
+inv_aed619,Janet Capital,"E-commerce, Healthcare, AgriTech",Khulna,0,50000,50000,3000000,High
+inv_9604c6,Jeffrey Capital,"FinTech, SaaS, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_a32fbe,Dan Capital,Healthcare,Rajshahi,20000,100000,200000,1500000,Medium
+inv_32942e,Karen Capital,E-commerce,Dhaka,50000,200000,100000,500000,Low
+inv_941d4c,Nicole Capital,Healthcare,Dhaka,20000,100000,200000,1500000,Medium
+inv_821c55,Peggy Capital,Healthcare,Dhaka,20000,100000,200000,1500000,Medium
+inv_1982ff,Brandon Capital,"Healthcare, FinTech",Chattogram,50000,200000,100000,500000,Low
+inv_7a6bcf,Dawn Capital,"FinTech, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_0a3a6e,Jacob Capital,"E-commerce, Healthcare, FinTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_cf71ba,Warren Capital,"AgriTech, E-commerce, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_219ab8,Lindsay Capital,"FinTech, E-commerce, AgriTech",Dhaka,50000,200000,100000,500000,Low
+inv_eb3f91,Karen Capital,"FinTech, E-commerce, SaaS",Dhaka,0,50000,50000,3000000,High
+inv_4544cb,Tina Capital,Healthcare,Rajshahi,0,50000,50000,3000000,High
+inv_2bb13c,Drew Capital,"SaaS, FinTech, E-commerce",Sylhet,20000,100000,200000,1500000,Medium
+inv_1f3e08,Gabriel Capital,"FinTech, E-commerce, AgriTech",Khulna,20000,100000,200000,1500000,Medium
+inv_5dfc07,William Capital,"SaaS, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_a31ec8,Theodore Capital,"AgriTech, E-commerce, FinTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_b0f09c,Lisa Capital,AgriTech,Khulna,20000,100000,200000,1500000,Medium
+inv_732ab0,Lauren Capital,E-commerce,Dhaka,20000,100000,200000,1500000,Medium
+inv_10bd35,Roger Capital,AgriTech,Chattogram,50000,200000,100000,500000,Low
+inv_8ba104,Jerry Capital,"Healthcare, SaaS",Chattogram,20000,100000,200000,1500000,Medium
+inv_bd8d6a,Judy Capital,"Healthcare, AgriTech, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_56bb79,Joshua Capital,"Healthcare, SaaS, AgriTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_7c445f,Carl Capital,"E-commerce, SaaS",Rajshahi,50000,200000,100000,500000,Low
+inv_bf1557,Joseph Capital,"AgriTech, FinTech, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_21b1d7,Michelle Capital,"SaaS, E-commerce",Sylhet,50000,200000,100000,500000,Low
+inv_fddc51,Paula Capital,"FinTech, Healthcare, E-commerce",Dhaka,50000,200000,100000,500000,Low
+inv_122e10,Kyle Capital,AgriTech,Khulna,50000,200000,100000,500000,Low
+inv_b2dae6,Ryan Capital,Healthcare,Dhaka,50000,200000,100000,500000,Low
+inv_5a631f,Monica Capital,FinTech,Rajshahi,20000,100000,200000,1500000,Medium
+inv_b5b600,Susan Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_9b8f97,Joanna Capital,E-commerce,Sylhet,20000,100000,200000,1500000,Medium
+inv_9da0fa,David Capital,"SaaS, AgriTech",Dhaka,0,50000,50000,3000000,High
+inv_915c99,Brandon Capital,SaaS,Dhaka,20000,100000,200000,1500000,Medium
+inv_bb3f76,Joshua Capital,Healthcare,Dhaka,0,50000,50000,3000000,High
+inv_c77aa7,Tammy Capital,"Healthcare, AgriTech",Dhaka,50000,200000,100000,500000,Low
+inv_a37783,Robert Capital,"E-commerce, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_990c3e,Debra Capital,Healthcare,Chattogram,50000,200000,100000,500000,Low
+inv_fc545d,Tammie Capital,"AgriTech, E-commerce",Chattogram,20000,100000,200000,1500000,Medium
+inv_5c2275,Albert Capital,"SaaS, E-commerce",Chattogram,20000,100000,200000,1500000,Medium
+inv_551d75,John Capital,AgriTech,Dhaka,50000,200000,100000,500000,Low
+inv_90d463,Timothy Capital,Healthcare,Dhaka,20000,100000,200000,1500000,Medium
+inv_980e62,Joy Capital,"SaaS, Healthcare, E-commerce",Sylhet,50000,200000,100000,500000,Low
+inv_8ac8b6,Jeremy Capital,E-commerce,Chattogram,20000,100000,200000,1500000,Medium
+inv_ddfb6f,Taylor Capital,"FinTech, Healthcare, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_0222c1,Courtney Capital,"FinTech, E-commerce",Chattogram,20000,100000,200000,1500000,Medium
+inv_a2270e,Carrie Capital,"Healthcare, AgriTech, FinTech",Rajshahi,50000,200000,100000,500000,Low
+inv_f308ff,Steven Capital,Healthcare,Dhaka,0,50000,50000,3000000,High
+inv_0dbdea,Michelle Capital,"SaaS, E-commerce, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_bbe83c,Tiffany Capital,"E-commerce, Healthcare, FinTech",Dhaka,0,50000,50000,3000000,High
+inv_8f9bb6,Cassandra Capital,E-commerce,Sylhet,0,50000,50000,3000000,High
+inv_201151,Steven Capital,"E-commerce, Healthcare",Dhaka,0,50000,50000,3000000,High
+inv_6fbae7,Tina Capital,Healthcare,Dhaka,20000,100000,200000,1500000,Medium
+inv_ffb3aa,Craig Capital,SaaS,Rajshahi,20000,100000,200000,1500000,Medium
+inv_d8ea27,Michael Capital,FinTech,Khulna,0,50000,50000,3000000,High
+inv_7b19aa,Paul Capital,"AgriTech, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_5c54b9,Michael Capital,"E-commerce, FinTech, SaaS",Khulna,20000,100000,200000,1500000,Medium
+inv_459371,Sarah Capital,"SaaS, AgriTech, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_d03dc5,David Capital,"AgriTech, E-commerce",Sylhet,20000,100000,200000,1500000,Medium
+inv_044fd0,Timothy Capital,"AgriTech, E-commerce, SaaS",Chattogram,20000,100000,200000,1500000,Medium
+inv_3f81ad,Jason Capital,"E-commerce, FinTech, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_722cc8,Chad Capital,"E-commerce, SaaS",Sylhet,50000,200000,100000,500000,Low
+inv_12724b,Miranda Capital,"SaaS, FinTech, Healthcare",Khulna,20000,100000,200000,1500000,Medium
+inv_efd8db,Angela Capital,AgriTech,Rajshahi,20000,100000,200000,1500000,Medium
+inv_42c547,Sheila Capital,"SaaS, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_b2ba3e,Katrina Capital,"Healthcare, FinTech",Sylhet,0,50000,50000,3000000,High
+inv_b10ad9,Oscar Capital,"SaaS, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_a3cd64,Kevin Capital,Healthcare,Dhaka,0,50000,50000,3000000,High
+inv_75ecdc,Manuel Capital,"Healthcare, E-commerce",Sylhet,0,50000,50000,3000000,High
+inv_c9cb94,Paige Capital,"FinTech, Healthcare, SaaS",Chattogram,20000,100000,200000,1500000,Medium
+inv_c7b3d0,Jesus Capital,"Healthcare, AgriTech, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_fc39a2,Ian Capital,"FinTech, Healthcare",Dhaka,0,50000,50000,3000000,High
+inv_23018e,Christopher Capital,"SaaS, AgriTech",Sylhet,0,50000,50000,3000000,High
+inv_3ff20f,Charles Capital,"FinTech, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_7c5952,Joshua Capital,"AgriTech, SaaS, E-commerce",Sylhet,20000,100000,200000,1500000,Medium
+inv_29fe5b,Andrew Capital,E-commerce,Dhaka,20000,100000,200000,1500000,Medium
+inv_c70926,Martin Capital,E-commerce,Dhaka,50000,200000,100000,500000,Low
+inv_e3bce7,Lindsey Capital,"FinTech, Healthcare",Dhaka,0,50000,50000,3000000,High
+inv_b6b2f9,Linda Capital,"E-commerce, FinTech, Healthcare",Khulna,50000,200000,100000,500000,Low
+inv_9d4317,Christopher Capital,"Healthcare, E-commerce",Chattogram,20000,100000,200000,1500000,Medium
+inv_bc6762,Derek Capital,"SaaS, FinTech, E-commerce",Dhaka,0,50000,50000,3000000,High
+inv_337397,Becky Capital,"Healthcare, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_e005ff,Tyler Capital,E-commerce,Sylhet,20000,100000,200000,1500000,Medium
+inv_105d49,Mike Capital,"FinTech, Healthcare, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_94580f,Amanda Capital,E-commerce,Sylhet,20000,100000,200000,1500000,Medium
+inv_bdcdda,Andrew Capital,"FinTech, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_bbd5f3,Sarah Capital,"SaaS, FinTech, AgriTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_95d328,John Capital,"SaaS, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_632cf5,Steven Capital,"AgriTech, FinTech",Khulna,20000,100000,200000,1500000,Medium
+inv_378036,Laura Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_8ea2b5,James Capital,"Healthcare, AgriTech, FinTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_f7c511,Brian Capital,E-commerce,Dhaka,0,50000,50000,3000000,High
+inv_32faf3,Stephanie Capital,"SaaS, Healthcare, E-commerce",Chattogram,20000,100000,200000,1500000,Medium
+inv_52e36d,Tyrone Capital,"AgriTech, FinTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_271c7b,Justin Capital,"FinTech, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_5781cc,Michelle Capital,SaaS,Dhaka,20000,100000,200000,1500000,Medium
+inv_41e354,Sheila Capital,"AgriTech, E-commerce",Chattogram,0,50000,50000,3000000,High
+inv_b061cb,Gerald Capital,"Healthcare, E-commerce",Khulna,50000,200000,100000,500000,Low
+inv_afe860,Lauren Capital,Healthcare,Chattogram,20000,100000,200000,1500000,Medium
+inv_719a99,Karen Capital,"Healthcare, AgriTech",Dhaka,50000,200000,100000,500000,Low
+inv_3e64fb,Melissa Capital,"FinTech, E-commerce",Chattogram,50000,200000,100000,500000,Low
+inv_540ecb,Christopher Capital,E-commerce,Khulna,0,50000,50000,3000000,High
+inv_3d4038,Maria Capital,"SaaS, E-commerce, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_e483a4,Kevin Capital,"SaaS, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_116263,Rebecca Capital,Healthcare,Dhaka,20000,100000,200000,1500000,Medium
+inv_253de1,Alyssa Capital,E-commerce,Chattogram,50000,200000,100000,500000,Low
+inv_df6a3e,Kyle Capital,"E-commerce, SaaS, AgriTech",Chattogram,0,50000,50000,3000000,High
+inv_6165e6,Michelle Capital,"E-commerce, Healthcare",Chattogram,20000,100000,200000,1500000,Medium
+inv_fb5195,Marcus Capital,AgriTech,Rajshahi,20000,100000,200000,1500000,Medium
+inv_d639b3,Laura Capital,"E-commerce, FinTech",Dhaka,0,50000,50000,3000000,High
+inv_4b46ef,Scott Capital,"E-commerce, FinTech, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_48a3d6,Priscilla Capital,"Healthcare, AgriTech, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_1ac525,Sharon Capital,"SaaS, AgriTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_34ea5c,Alex Capital,"E-commerce, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_3a1c73,Sarah Capital,E-commerce,Dhaka,20000,100000,200000,1500000,Medium
+inv_a92e50,Patrick Capital,"AgriTech, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_ea74a8,Larry Capital,"E-commerce, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_f024b4,Julie Capital,E-commerce,Chattogram,0,50000,50000,3000000,High
+inv_31ac83,Allison Capital,"E-commerce, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_6bd682,Sharon Capital,"E-commerce, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_0f6355,Cheryl Capital,"AgriTech, Healthcare, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_a00f87,Stacy Capital,"SaaS, FinTech, E-commerce",Sylhet,20000,100000,200000,1500000,Medium
+inv_a029cf,Ebony Capital,E-commerce,Dhaka,20000,100000,200000,1500000,Medium
+inv_a90657,Darrell Capital,"AgriTech, E-commerce, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_85816d,Jake Capital,"AgriTech, FinTech, SaaS",Chattogram,50000,200000,100000,500000,Low
+inv_18f155,Leon Capital,"E-commerce, AgriTech, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_73ce25,Jeffrey Capital,"E-commerce, AgriTech, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_380177,Brittney Capital,"FinTech, E-commerce",Khulna,0,50000,50000,3000000,High
+inv_6f6ba8,Brandon Capital,SaaS,Chattogram,0,50000,50000,3000000,High
+inv_9fc969,Timothy Capital,"FinTech, E-commerce, Healthcare",Dhaka,0,50000,50000,3000000,High
+inv_71829d,Christopher Capital,AgriTech,Sylhet,50000,200000,100000,500000,Low
+inv_272aee,Tyrone Capital,"Healthcare, E-commerce",Dhaka,0,50000,50000,3000000,High
+inv_c0e1d2,Barbara Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_e7bc6d,Rachel Capital,"FinTech, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_b627d3,Jacqueline Capital,"E-commerce, AgriTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_bfb9f4,Megan Capital,"FinTech, Healthcare",Khulna,0,50000,50000,3000000,High
+inv_0dc18b,David Capital,"FinTech, E-commerce",Sylhet,20000,100000,200000,1500000,Medium
+inv_6d3194,Kevin Capital,SaaS,Dhaka,20000,100000,200000,1500000,Medium
+inv_a53bc7,Stacey Capital,"SaaS, E-commerce, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_b46517,Emily Capital,E-commerce,Dhaka,50000,200000,100000,500000,Low
+inv_16300f,Megan Capital,"FinTech, SaaS, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_a6cf18,Kimberly Capital,"E-commerce, SaaS",Dhaka,0,50000,50000,3000000,High
+inv_9f6207,Julie Capital,"Healthcare, SaaS, AgriTech",Sylhet,50000,200000,100000,500000,Low
+inv_8d2578,Stephanie Capital,AgriTech,Chattogram,20000,100000,200000,1500000,Medium
+inv_67f543,Joseph Capital,"Healthcare, AgriTech, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_e64945,Vincent Capital,"AgriTech, SaaS",Chattogram,50000,200000,100000,500000,Low
+inv_90654b,Mark Capital,"Healthcare, AgriTech, FinTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_98863d,Jennifer Capital,"SaaS, Healthcare",Chattogram,20000,100000,200000,1500000,Medium
+inv_34fe59,Stephanie Capital,SaaS,Sylhet,0,50000,50000,3000000,High
+inv_daf2c0,Jeffrey Capital,"SaaS, E-commerce, AgriTech",Dhaka,50000,200000,100000,500000,Low
+inv_3ece66,Daniel Capital,SaaS,Dhaka,0,50000,50000,3000000,High
+inv_4433d6,William Capital,SaaS,Dhaka,0,50000,50000,3000000,High
+inv_daca8f,Anthony Capital,AgriTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_6e31b7,Andrew Capital,"Healthcare, FinTech, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_898b08,Harold Capital,"AgriTech, E-commerce, Healthcare",Chattogram,50000,200000,100000,500000,Low
+inv_0ffbe9,Ryan Capital,"SaaS, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_e5d62e,Nathaniel Capital,"E-commerce, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_d640cb,Heather Capital,"SaaS, AgriTech, E-commerce",Dhaka,50000,200000,100000,500000,Low
+inv_fab004,Thomas Capital,AgriTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_76ad58,Jessica Capital,SaaS,Chattogram,0,50000,50000,3000000,High
+inv_1d9958,Richard Capital,E-commerce,Khulna,20000,100000,200000,1500000,Medium
+inv_73a246,Donald Capital,"E-commerce, SaaS",Chattogram,20000,100000,200000,1500000,Medium
+inv_c26bd9,Kimberly Capital,E-commerce,Sylhet,20000,100000,200000,1500000,Medium
+inv_88f784,Dustin Capital,"Healthcare, E-commerce",Dhaka,50000,200000,100000,500000,Low
+inv_113522,Jonathan Capital,"Healthcare, E-commerce, SaaS",Chattogram,50000,200000,100000,500000,Low
+inv_b92970,Erin Capital,"FinTech, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_3e0f8b,Brittany Capital,"SaaS, FinTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_519dff,Allison Capital,Healthcare,Khulna,0,50000,50000,3000000,High
+inv_f20ae0,Kimberly Capital,"Healthcare, AgriTech",Dhaka,50000,200000,100000,500000,Low
+inv_93c850,Kathryn Capital,"SaaS, AgriTech, Healthcare",Chattogram,50000,200000,100000,500000,Low
+inv_25c193,Nicole Capital,FinTech,Dhaka,50000,200000,100000,500000,Low
+inv_a33e9a,Walter Capital,"E-commerce, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_07dceb,Robin Capital,"Healthcare, AgriTech",Dhaka,50000,200000,100000,500000,Low
+inv_6ddaa3,Samuel Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_56d1a7,David Capital,"Healthcare, FinTech",Dhaka,0,50000,50000,3000000,High
+inv_4f6e5f,Alicia Capital,"AgriTech, SaaS, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_2c1ed2,Gary Capital,E-commerce,Khulna,20000,100000,200000,1500000,Medium
+inv_198b43,Jaime Capital,E-commerce,Rajshahi,20000,100000,200000,1500000,Medium
+inv_d65380,Brian Capital,"FinTech, E-commerce",Chattogram,20000,100000,200000,1500000,Medium
+inv_08cfc8,Danielle Capital,"FinTech, AgriTech, SaaS",Sylhet,50000,200000,100000,500000,Low
+inv_5addf0,Matthew Capital,"AgriTech, SaaS, Healthcare",Rajshahi,50000,200000,100000,500000,Low
+inv_dd7661,Carrie Capital,Healthcare,Chattogram,50000,200000,100000,500000,Low
+inv_de0438,Ashley Capital,"E-commerce, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_69ee3e,Amanda Capital,"AgriTech, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_70f248,Jessica Capital,SaaS,Chattogram,50000,200000,100000,500000,Low
+inv_12aa21,Stacey Capital,"AgriTech, E-commerce",Khulna,20000,100000,200000,1500000,Medium
+inv_172362,Tara Capital,"FinTech, AgriTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_79ecc9,Paula Capital,"Healthcare, FinTech, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_b031b8,Hannah Capital,AgriTech,Dhaka,0,50000,50000,3000000,High
+inv_52ec7e,Steven Capital,"SaaS, AgriTech",Dhaka,0,50000,50000,3000000,High
+inv_9d3c86,Katherine Capital,"FinTech, Healthcare, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_78449f,David Capital,E-commerce,Chattogram,20000,100000,200000,1500000,Medium
+inv_144f4d,Luis Capital,"E-commerce, AgriTech, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_df06b1,Seth Capital,"AgriTech, Healthcare, E-commerce",Rajshahi,20000,100000,200000,1500000,Medium
+inv_25272c,Caitlin Capital,"AgriTech, SaaS",Dhaka,0,50000,50000,3000000,High
+inv_4f99c7,Kathy Capital,AgriTech,Chattogram,20000,100000,200000,1500000,Medium
+inv_92c2b0,George Capital,"SaaS, FinTech, AgriTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_160f87,Ricardo Capital,"Healthcare, SaaS, FinTech",Dhaka,0,50000,50000,3000000,High
+inv_48eec3,John Capital,"AgriTech, FinTech",Khulna,50000,200000,100000,500000,Low
+inv_a1687b,Christina Capital,"E-commerce, SaaS",Sylhet,0,50000,50000,3000000,High
+inv_597381,Connie Capital,"AgriTech, SaaS, E-commerce",Khulna,50000,200000,100000,500000,Low
+inv_49dc78,Ethan Capital,"AgriTech, Healthcare",Chattogram,20000,100000,200000,1500000,Medium
+inv_3c1de2,Paul Capital,"SaaS, Healthcare, FinTech",Chattogram,50000,200000,100000,500000,Low
+inv_7cf511,Sheena Capital,FinTech,Khulna,50000,200000,100000,500000,Low
+inv_d8f188,Joshua Capital,"AgriTech, E-commerce, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_497b61,John Capital,"FinTech, E-commerce",Dhaka,50000,200000,100000,500000,Low
+inv_68c028,George Capital,SaaS,Khulna,20000,100000,200000,1500000,Medium
+inv_c681fe,Marissa Capital,"Healthcare, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_1987b8,Anne Capital,SaaS,Dhaka,20000,100000,200000,1500000,Medium
+inv_9b02cf,John Capital,AgriTech,Khulna,20000,100000,200000,1500000,Medium
+inv_b4ab4c,Melissa Capital,"Healthcare, AgriTech, SaaS",Rajshahi,50000,200000,100000,500000,Low
+inv_900c28,Chad Capital,FinTech,Sylhet,0,50000,50000,3000000,High
+inv_263e64,Charles Capital,"E-commerce, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_09bc72,Perry Capital,"Healthcare, E-commerce, SaaS",Khulna,0,50000,50000,3000000,High
+inv_ba7df5,Joshua Capital,"FinTech, SaaS, Healthcare",Khulna,0,50000,50000,3000000,High
+inv_35b32b,Kathleen Capital,"Healthcare, FinTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_f5a835,Tracy Capital,"AgriTech, FinTech",Sylhet,20000,100000,200000,1500000,Medium
+inv_5cf7af,David Capital,"SaaS, Healthcare, FinTech",Chattogram,0,50000,50000,3000000,High
+inv_b442c2,Christopher Capital,"SaaS, FinTech, AgriTech",Khulna,50000,200000,100000,500000,Low
+inv_cee47d,Emily Capital,"SaaS, E-commerce, Healthcare",Chattogram,20000,100000,200000,1500000,Medium
+inv_3deab7,Katrina Capital,FinTech,Sylhet,0,50000,50000,3000000,High
+inv_5a8b50,Valerie Capital,SaaS,Khulna,0,50000,50000,3000000,High
+inv_0d4eb9,Antonio Capital,E-commerce,Dhaka,50000,200000,100000,500000,Low
+inv_921d0c,Angela Capital,"AgriTech, Healthcare",Dhaka,0,50000,50000,3000000,High
+inv_65eca8,Howard Capital,"E-commerce, FinTech, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_089697,Antonio Capital,"FinTech, AgriTech, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_8d5401,Larry Capital,"FinTech, E-commerce",Chattogram,50000,200000,100000,500000,Low
+inv_03a824,Donna Capital,Healthcare,Dhaka,50000,200000,100000,500000,Low
+inv_4a5fb0,Kristen Capital,"AgriTech, SaaS",Sylhet,20000,100000,200000,1500000,Medium
+inv_3e97b7,Christina Capital,"FinTech, AgriTech",Dhaka,0,50000,50000,3000000,High
+inv_71c9ee,Richard Capital,"AgriTech, FinTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_c18eec,Nathan Capital,"FinTech, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_be3ac2,Christina Capital,Healthcare,Khulna,20000,100000,200000,1500000,Medium
+inv_4aaa16,Erica Capital,"SaaS, AgriTech, FinTech",Khulna,0,50000,50000,3000000,High
+inv_788f18,Aaron Capital,"Healthcare, AgriTech, FinTech",Rajshahi,0,50000,50000,3000000,High
+inv_2032e7,Charles Capital,"AgriTech, FinTech",Chattogram,50000,200000,100000,500000,Low
+inv_26bed5,Gerald Capital,"Healthcare, FinTech, AgriTech",Chattogram,50000,200000,100000,500000,Low
+inv_88c92b,Mark Capital,FinTech,Dhaka,50000,200000,100000,500000,Low
+inv_cba208,Shawn Capital,FinTech,Chattogram,20000,100000,200000,1500000,Medium
+inv_fac97a,Amanda Capital,"SaaS, Healthcare",Khulna,0,50000,50000,3000000,High
+inv_84e31c,Elizabeth Capital,"AgriTech, E-commerce, FinTech",Chattogram,50000,200000,100000,500000,Low
+inv_5ccb7d,Kelly Capital,AgriTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_4a5b20,Kevin Capital,"SaaS, Healthcare",Chattogram,50000,200000,100000,500000,Low
+inv_2789e5,Lisa Capital,SaaS,Sylhet,20000,100000,200000,1500000,Medium
+inv_a1aa66,Samantha Capital,Healthcare,Dhaka,20000,100000,200000,1500000,Medium
+inv_95038f,Raymond Capital,"E-commerce, AgriTech, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_24d331,Chad Capital,"E-commerce, AgriTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_1806de,Rachel Capital,"Healthcare, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_45ab4b,Robert Capital,"AgriTech, Healthcare, SaaS",Khulna,20000,100000,200000,1500000,Medium
+inv_fb56e1,Andrew Capital,"E-commerce, SaaS, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_a5818d,Tina Capital,AgriTech,Khulna,50000,200000,100000,500000,Low
+inv_4a6aec,Stacy Capital,"SaaS, FinTech, Healthcare",Chattogram,20000,100000,200000,1500000,Medium
+inv_c55f0d,Jennifer Capital,"FinTech, E-commerce, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_8e934e,Rebecca Capital,"E-commerce, AgriTech, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_d7a277,Clifford Capital,E-commerce,Sylhet,20000,100000,200000,1500000,Medium
+inv_c97771,Sandra Capital,"FinTech, AgriTech, E-commerce",Rajshahi,20000,100000,200000,1500000,Medium
+inv_2bd570,Michelle Capital,SaaS,Dhaka,20000,100000,200000,1500000,Medium
+inv_59abd8,Tina Capital,AgriTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_280d24,Kimberly Capital,"E-commerce, Healthcare",Dhaka,0,50000,50000,3000000,High
+inv_963f60,William Capital,"SaaS, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_9b89ed,Steve Capital,"SaaS, AgriTech, E-commerce",Dhaka,50000,200000,100000,500000,Low
+inv_2021fb,Angela Capital,Healthcare,Dhaka,50000,200000,100000,500000,Low
+inv_b1617a,Lisa Capital,"E-commerce, Healthcare, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_9799cb,Jacqueline Capital,"SaaS, AgriTech, FinTech",Chattogram,50000,200000,100000,500000,Low
+inv_3a4df1,Joseph Capital,"E-commerce, FinTech, AgriTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_17c020,Anna Capital,"E-commerce, Healthcare",Sylhet,50000,200000,100000,500000,Low
+inv_d4f753,Heidi Capital,FinTech,Dhaka,50000,200000,100000,500000,Low
+inv_ac7fa4,Sandra Capital,SaaS,Rajshahi,20000,100000,200000,1500000,Medium
+inv_d1fdcb,Maria Capital,FinTech,Dhaka,20000,100000,200000,1500000,Medium
+inv_90b8b1,Samuel Capital,"SaaS, E-commerce",Sylhet,50000,200000,100000,500000,Low
+inv_c18205,Michele Capital,AgriTech,Dhaka,0,50000,50000,3000000,High
+inv_8b2c7c,Robert Capital,"Healthcare, E-commerce",Chattogram,50000,200000,100000,500000,Low
+inv_f7e2e9,David Capital,"FinTech, SaaS, E-commerce",Dhaka,0,50000,50000,3000000,High
+inv_b51fe8,Laurie Capital,SaaS,Dhaka,20000,100000,200000,1500000,Medium
+inv_ff26be,Cheryl Capital,"AgriTech, SaaS, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_0b91a5,Anthony Capital,"FinTech, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_d0ed7e,James Capital,AgriTech,Sylhet,50000,200000,100000,500000,Low
+inv_0b0a44,Wayne Capital,SaaS,Rajshahi,20000,100000,200000,1500000,Medium
+inv_9da5dd,Michelle Capital,"E-commerce, FinTech, AgriTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_63bb4f,Austin Capital,"SaaS, Healthcare, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_226dd2,Michael Capital,"FinTech, AgriTech, E-commerce",Dhaka,50000,200000,100000,500000,Low
+inv_5271a8,Amanda Capital,"E-commerce, FinTech, AgriTech",Dhaka,0,50000,50000,3000000,High
+inv_9aa88f,Michele Capital,"FinTech, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_94fd8c,Courtney Capital,"FinTech, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_6ffd0d,Shannon Capital,"SaaS, E-commerce, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_e1d920,Isaac Capital,"Healthcare, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_c005fb,Kristy Capital,"E-commerce, SaaS, Healthcare",Sylhet,20000,100000,200000,1500000,Medium
+inv_b80b18,Natalie Capital,"AgriTech, SaaS, E-commerce",Dhaka,50000,200000,100000,500000,Low
+inv_011ca3,Joshua Capital,FinTech,Rajshahi,0,50000,50000,3000000,High
+inv_33a31e,Tammy Capital,"Healthcare, E-commerce, FinTech",Dhaka,50000,200000,100000,500000,Low
+inv_ced1ea,Lisa Capital,"FinTech, Healthcare",Khulna,50000,200000,100000,500000,Low
+inv_960313,Francis Capital,"Healthcare, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_bbf922,Frederick Capital,"E-commerce, AgriTech, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_220b40,Jasmine Capital,FinTech,Rajshahi,50000,200000,100000,500000,Low
+inv_99908f,Eric Capital,"E-commerce, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_2a6519,Christopher Capital,AgriTech,Khulna,20000,100000,200000,1500000,Medium
+inv_b61685,Roger Capital,"AgriTech, Healthcare",Dhaka,0,50000,50000,3000000,High
+inv_76c849,Rachel Capital,SaaS,Dhaka,0,50000,50000,3000000,High
+inv_56043d,Nicole Capital,"Healthcare, E-commerce, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_4e94f7,Megan Capital,"AgriTech, E-commerce, Healthcare",Chattogram,0,50000,50000,3000000,High
+inv_c7b988,Justin Capital,"Healthcare, SaaS",Dhaka,20000,100000,200000,1500000,Medium
+inv_aaa46f,Eric Capital,"SaaS, E-commerce",Dhaka,50000,200000,100000,500000,Low
+inv_a8d23a,Clarence Capital,Healthcare,Chattogram,50000,200000,100000,500000,Low
+inv_8c1b6e,Allison Capital,Healthcare,Sylhet,50000,200000,100000,500000,Low
+inv_8e30c0,Jesse Capital,Healthcare,Rajshahi,20000,100000,200000,1500000,Medium
+inv_044706,Jeffery Capital,"FinTech, AgriTech",Khulna,50000,200000,100000,500000,Low
+inv_cd2769,Gloria Capital,"SaaS, FinTech, AgriTech",Dhaka,50000,200000,100000,500000,Low
+inv_deb1f7,Meghan Capital,"AgriTech, Healthcare, SaaS",Sylhet,50000,200000,100000,500000,Low
+inv_54c643,Billy Capital,Healthcare,Sylhet,50000,200000,100000,500000,Low
+inv_19a5fa,Stephanie Capital,SaaS,Chattogram,50000,200000,100000,500000,Low
+inv_2cd385,Brandon Capital,E-commerce,Chattogram,50000,200000,100000,500000,Low
+inv_d9d274,Bradley Capital,AgriTech,Khulna,20000,100000,200000,1500000,Medium
+inv_de53ea,Christopher Capital,SaaS,Rajshahi,50000,200000,100000,500000,Low
+inv_9d771f,Dominique Capital,SaaS,Dhaka,0,50000,50000,3000000,High
+inv_29a167,Ann Capital,"SaaS, Healthcare, E-commerce",Dhaka,20000,100000,200000,1500000,Medium
+inv_7ee3a9,Taylor Capital,E-commerce,Rajshahi,20000,100000,200000,1500000,Medium
+inv_1f8ba7,Mary Capital,AgriTech,Dhaka,50000,200000,100000,500000,Low
+inv_a72f27,Rebecca Capital,"FinTech, SaaS",Dhaka,0,50000,50000,3000000,High
+inv_35997a,Jo Capital,"FinTech, E-commerce, AgriTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_29019e,Sandra Capital,"AgriTech, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_1b4ffe,Chad Capital,"AgriTech, SaaS",Rajshahi,0,50000,50000,3000000,High
+inv_4d5d88,William Capital,FinTech,Dhaka,50000,200000,100000,500000,Low
+inv_43b47d,Richard Capital,"AgriTech, Healthcare, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_a5cc53,Chelsea Capital,AgriTech,Chattogram,50000,200000,100000,500000,Low
+inv_9aaeae,Rachel Capital,"FinTech, SaaS",Dhaka,50000,200000,100000,500000,Low
+inv_900dd1,Danielle Capital,"SaaS, Healthcare, FinTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_8de04f,April Capital,"FinTech, AgriTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_8ad65c,Carolyn Capital,SaaS,Dhaka,50000,200000,100000,500000,Low
+inv_100bf0,Cassandra Capital,E-commerce,Chattogram,20000,100000,200000,1500000,Medium
+inv_301a97,Taylor Capital,"E-commerce, Healthcare, FinTech",Chattogram,50000,200000,100000,500000,Low
+inv_47a959,Sharon Capital,AgriTech,Chattogram,50000,200000,100000,500000,Low
+inv_7aee6d,Dawn Capital,"Healthcare, E-commerce",Khulna,50000,200000,100000,500000,Low
+inv_dbf4c0,Todd Capital,"SaaS, FinTech",Rajshahi,20000,100000,200000,1500000,Medium
+inv_b7cc78,Garrett Capital,"SaaS, Healthcare, FinTech",Chattogram,20000,100000,200000,1500000,Medium
+inv_5e7254,Penny Capital,"FinTech, AgriTech, E-commerce",Chattogram,50000,200000,100000,500000,Low
+inv_2de790,Susan Capital,Healthcare,Chattogram,20000,100000,200000,1500000,Medium
+inv_77553b,Sheila Capital,"E-commerce, Healthcare, FinTech",Dhaka,20000,100000,200000,1500000,Medium
+inv_88a7f7,Jaclyn Capital,"SaaS, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_22e475,Elizabeth Capital,"SaaS, FinTech",Dhaka,0,50000,50000,3000000,High
+inv_192775,Jamie Capital,"AgriTech, Healthcare",Dhaka,50000,200000,100000,500000,Low
+inv_dc871a,Toni Capital,"E-commerce, Healthcare",Dhaka,20000,100000,200000,1500000,Medium
+inv_19773a,Emily Capital,"AgriTech, Healthcare, SaaS",Chattogram,50000,200000,100000,500000,Low
+inv_8cc2e4,Tammy Capital,Healthcare,Dhaka,50000,200000,100000,500000,Low
+inv_4d6417,Lawrence Capital,FinTech,Dhaka,50000,200000,100000,500000,Low
